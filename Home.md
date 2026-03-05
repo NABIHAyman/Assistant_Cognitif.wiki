@@ -5,17 +5,17 @@
 <hr>
 <h2>Table des matières</h2>
 <ul>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#architecture-du-syst%C3%A8me">Architecture du système</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#pipeline-de-traitement">Pipeline de traitement</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#configuration-llm--instructionsmd">Configuration LLM — instructions.md</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#orchestrateur--r%C3%A9f%C3%A9rence">Orchestrateur — Référence</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#ex%C3%A9cuteur--r%C3%A9f%C3%A9rence">Exécuteur — Référence</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#recherche--r%C3%A9f%C3%A9rence">Recherche — Référence</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#consolidateur--r%C3%A9f%C3%A9rence">Consolidateur — Référence</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#gestion-des-quotas-api">Gestion des quotas API</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#arborescence-m%C3%A9moire">Arborescence mémoire</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#d%C3%A9cisions-architecturales">Décisions architecturales</a></li>
-<li><a href="https://claude.ai/chat/42066c56-5527-40d3-9566-e63978256477#roadmap">Roadmap</a></li>
+<li><a href="#">Architecture du système</a></li>
+<li><a href="#">Pipeline de traitement</a></li>
+<li><a href="#">Configuration LLM — instructions.md</a></li>
+<li><a href="#">Orchestrateur — Référence</a></li>
+<li><a href="#">Exécuteur — Référence</a></li>
+<li><a href="#">Recherche — Référence</a></li>
+<li><a href="#">Consolidateur — Référence</a></li>
+<li><a href="#">Gestion des quotas API</a></li>
+<li><a href="#">Arborescence mémoire</a></li>
+<li><a href="#">Décisions architecturales</a></li>
+<li><a href="#">Roadmap</a></li>
 </ul>
 <hr>
 <h2>Architecture du système</h2>
