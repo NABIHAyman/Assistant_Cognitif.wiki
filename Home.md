@@ -5,17 +5,17 @@
 <hr>
 <h2>Table des matières</h2>
 <ul>
-<li><a href="#">Architecture du système</a></li>
-<li><a href="#">Pipeline de traitement</a></li>
-<li><a href="#">Configuration LLM — instructions.md</a></li>
-<li><a href="#">Orchestrateur — Référence</a></li>
-<li><a href="#">Exécuteur — Référence</a></li>
-<li><a href="#">Recherche — Référence</a></li>
-<li><a href="#">Consolidateur — Référence</a></li>
-<li><a href="#">Gestion des quotas API</a></li>
-<li><a href="#">Arborescence mémoire</a></li>
-<li><a href="#">Décisions architecturales</a></li>
-<li><a href="#">Roadmap</a></li>
+  <li><a href="#architecture">Architecture du système</a></li>
+  <li><a href="#pipeline">Pipeline de traitement</a></li>
+  <li><a href="#config-llm">Configuration LLM — instructions.md</a></li>
+  <li><a href="#orchestrateur">Orchestrateur — Référence</a></li>
+  <li><a href="#executeur">Exécuteur — Référence</a></li>
+  <li><a href="#recherche">Recherche — Référence</a></li>
+  <li><a href="#consolidateur">Consolidateur — Référence</a></li>
+  <li><a href="#quotas">Gestion des quotas API</a></li>
+  <li><a href="#arborescence">Arborescence mémoire</a></li>
+  <li><a href="#decisions">Décisions architecturales</a></li>
+  <li><a href="#roadmap">Roadmap</a></li>
 </ul>
 <hr>
 <h2>Architecture du système</h2>
