@@ -1,4 +1,7 @@
-
+![Python](https://img.shields.io/badge/python-3.11-blue)
+![Docker](https://img.shields.io/badge/docker-ready-blue)
+![LLM](https://img.shields.io/badge/LLM-Gemini-orange)
+![License](https://img.shields.io/badge/license-MIT-green)* 1. 
 
 ---
 
