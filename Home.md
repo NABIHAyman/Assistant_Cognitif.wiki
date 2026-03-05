@@ -7,6 +7,9 @@
 
 # Assistant Cognitif — Documentation
 
+<img width="1200" height="654" alt="image" src="https://github.com/user-attachments/assets/91cffb2f-d143-4e68-82de-0b38ab524a71" />
+
+
 Bienvenue sur le wiki du projet. Cette documentation couvre l'architecture technique, les décisions de conception, et les guides d'utilisation avancée.
 
 ---
