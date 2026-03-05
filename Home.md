@@ -18,7 +18,7 @@
   <li><a href="#roadmap">Roadmap</a></li>
 </ul>
 <hr>
-<h2>Architecture du système</h2>
+<h2 id="architecture">Architecture du système</h2>
 <p>Le système est organisé en deux couches distinctes.</p>
 <p><strong>Couche de gouvernance</strong> — gère le flux des propositions avant intégration dans la mémoire.</p>
 <pre><code>images/inbox/
@@ -36,7 +36,7 @@ memory/**/*.md  (mémoire permanente)
 consolidate.py   →  fusion des fichiers thématiquement proches
 </code></pre>
 <hr>
-<h2>Pipeline de traitement</h2>
+<h2 id="pipeline">Pipeline de traitement</h2>
 <h3>1. Optimisation de l'image</h3>
 <p>Avant tout appel API, l'image est optimisée en mémoire :</p>
 <ul>
@@ -78,7 +78,7 @@ contrainte JSON absolue (format de sortie)
 <h3>5. Validation humaine</h3>
 <p>L'exécuteur présente chaque proposition avec l'analyse complète, le contenu à insérer, et les métadonnées. La décision est humaine — jamais automatique.</p>
 <hr>
-<h2>Configuration LLM — <code>instructions.md</code></h2>
+<h2 id="config-llm">Configuration LLM — <code>instructions.md</code></h2>
 <p>Fichier unique situé dans <code>assistant/core/instructions.md</code>. C'est le seul fichier à modifier pour changer le comportement du système.</p>
 <p><strong>Structure :</strong></p>
 <pre><code class="language-markdown"># MISSION
@@ -107,7 +107,7 @@ Contexte utilisateur et règle d'or.
 <li><code>architecture.md</code> ❌ (trop vague)</li>
 </ul>
 <hr>
-<h2>Orchestrateur — Référence</h2>
+<h2 id="orchestrator">Orchestrateur — Référence</h2>
 <p><strong>Fichier :</strong> <code>src/orchestrator_gemini.py</code><br>
 <strong>Version :</strong> V2.4</p>
 
